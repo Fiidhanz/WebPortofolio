@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Hafiidh Yupiza Ramadhani — Portfolio</title>
-<meta name="description" content="Portfolio Hafiidh Yupiza Ramadhani — Full-Stack Developer, UI/UX, AI/NLP, dan Creative Technology.">
+<meta name="description" content="Portfolio of Hafiidh Yupiza Ramadhani — Software Developer &amp; Creative Technologist: full-stack development, UI/UX, AI, and creative technology.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Libre+Baskerville:wght@400;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -74,8 +74,8 @@ header,main,footer{position:relative;z-index:1}
 .reel{position:relative;overflow:hidden;height:clamp(180px,24vw,300px);margin-top:40px;border:1px solid var(--line);background:var(--paper-dark)}
 .reel video{position:absolute;left:0;top:-12%;width:100%;height:124%;object-fit:cover;filter:grayscale(1) contrast(1.15);transition:filter .5s}.reel:hover video{filter:none}
 .reel .lab{position:absolute;left:12px;bottom:10px;color:#fff;mix-blend-mode:difference}
-.soc{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);margin-top:26px;text-align:center;font:800 11px/1 'Plus Jakarta Sans',sans-serif;text-transform:uppercase;letter-spacing:.14em}
-.soc a{padding:18px 6px;border-right:1px solid var(--line);transition:background .25s,color .25s}.soc a:last-child{border-right:0}.soc a:hover{background:var(--ink);color:var(--paper)}
+.soc{display:grid;grid-template-columns:repeat(6,1fr);border-top:1px solid var(--line);margin-top:26px;text-align:center;font:800 11px/1 'Plus Jakarta Sans',sans-serif;text-transform:uppercase;letter-spacing:.14em}
+.soc a{display:flex;flex-direction:column;align-items:center;gap:8px;padding:18px 6px;border-right:1px solid var(--line);transition:background .25s,color .25s}.soc a:last-child{border-right:0}.soc a:hover{background:var(--ink);color:var(--paper)}
 /* fig */
 .fig{border:1px solid var(--line);background:rgba(255,253,247,.55);margin-bottom:34px}
 .fig canvas{display:block;width:100%;height:280px;cursor:grab;touch-action:pan-y}.fig canvas:active{cursor:grabbing}
@@ -107,6 +107,8 @@ header,main,footer{position:relative;z-index:1}
 .caps{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--line)}
 .cap{padding:26px 22px;border-right:1px solid var(--line)}.cap:last-child{border-right:0}.cap h3{font-family:'Libre Baskerville',serif;font-size:1.25rem;margin-top:10px}.cap p{font-size:13px;line-height:1.7;margin-top:8px;color:var(--muted)}
 .tilt{transform-style:preserve-3d;will-change:transform}
+.heroRole{margin-bottom:10px;letter-spacing:.14em}
+.hint{display:none}
 /* exp */
 .ti{position:relative;display:grid;grid-template-columns:180px minmax(0,1fr);gap:34px;padding:30px 0}
 .ti::before{content:"";position:absolute;top:0;left:0;right:0;height:1px;background:var(--line);transform:scaleX(var(--p,1));transform-origin:left}
@@ -114,8 +116,64 @@ header,main,footer{position:relative;z-index:1}
 .td{font:500 11.5px/1.8 'DM Mono',monospace;text-transform:uppercase}
 .tt{font-family:'Libre Baskerville',serif;font-size:clamp(1.15rem,2vw,1.65rem);line-height:1.25}
 .org{font-size:13px;font-weight:700;margin-top:10px}
+.lnk.vis{display:inline-block;margin-top:14px}
 .ti ul{margin-top:14px;display:grid;gap:6px}.ti li{position:relative;padding-left:18px;font-size:14px;line-height:1.75;color:var(--muted)}.ti li::before{content:"";position:absolute;left:0;top:.8em;width:8px;height:1px;background:var(--accent)}
 .ti p.x{font-size:14px;line-height:1.8;color:var(--muted);margin-top:14px}
+/* icons, whatsapp, preview */
+.ic{width:1.15em;height:1.15em;flex:none;display:inline-block;vertical-align:-.2em}
+.ic.s{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.ic.f{fill:currentColor}
+.soc .ic{width:20px;height:20px}
+.ftg li a{display:inline-flex;align-items:center;gap:9px}
+.mail>span:first-child{display:inline-flex;align-items:center;gap:10px}
+.waf{display:grid;gap:10px;margin-bottom:12px}
+.waf input,.waf textarea{width:100%;background:transparent;border:1px solid rgba(244,241,232,.5);color:var(--paper);padding:13px 14px;font:400 13px 'Plus Jakarta Sans',sans-serif;resize:vertical;outline:0;transition:border-color .2s}
+.waf input:focus,.waf textarea:focus{border-color:#25D366}.waf ::placeholder{color:#8e8a81}
+.mail.wa{width:100%;background:#25D366;border-color:#25D366;color:#06210f;cursor:pointer}.mail.wa:hover{background:#fff;border-color:#fff;color:#06210f}
+.wa-fab{position:fixed;right:20px;bottom:20px;z-index:60;width:54px;height:54px;border-radius:50%;background:#25D366;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,.25);transition:transform .25s}
+.wa-fab .ic{width:28px;height:28px}
+.wa-fab::before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25D366;animation:waPing 2.2s ease-out infinite;pointer-events:none}
+@keyframes waPing{0%{transform:scale(1);opacity:.7}100%{transform:scale(1.7);opacity:0}}
+.wa-fab:hover{transform:scale(1.08)}
+.wa-tip{position:absolute;right:66px;top:50%;transform:translateY(-50%) translateX(8px);background:var(--ink);color:#fff;padding:8px 12px;white-space:nowrap;font:500 10px 'DM Mono',monospace;letter-spacing:.14em;text-transform:uppercase;opacity:0;pointer-events:none;transition:all .3s}
+.wa-fab:hover .wa-tip{opacity:1;transform:translateY(-50%)}
+.pv{border:1px solid var(--line);background:var(--white);margin-top:24px}
+.pvf{position:relative;aspect-ratio:16/10;overflow:hidden;background:#fff}
+.pvf iframe{position:absolute;left:0;top:0;width:1280px;height:800px;border:0;transform-origin:0 0;background:#fff}
+.pvn{padding:9px 14px;border-top:1px solid var(--line);font:500 10px 'DM Mono',monospace;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+/* gallery (slider foto) */
+.gtabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.gtab{border:1px solid var(--ink);padding:9px 16px;font:700 11px/1 'Plus Jakarta Sans',sans-serif;text-transform:uppercase;letter-spacing:.14em;transition:background .25s,color .25s,border-color .25s}
+.gtab:hover{background:var(--ink);color:var(--paper)}.gtab.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.gtab sup{font:500 9px 'DM Mono',monospace;margin-left:5px}
+.gal{position:relative;border:1px solid var(--line);background:var(--ink);overflow:hidden;aspect-ratio:16/9;max-height:78vh;width:100%;user-select:none;-webkit-user-select:none;touch-action:pan-y}
+.gal::before{content:"";position:absolute;inset:12px;border:1px solid rgba(255,253,247,.5);z-index:4;pointer-events:none}
+.gal::after{content:"";position:absolute;left:0;right:0;top:0;height:30%;z-index:4;pointer-events:none;background:linear-gradient(to bottom,transparent,rgba(196,61,97,.25),transparent);transform:translateY(-130%);animation:scan 6s ease-in-out infinite}
+@keyframes scan{0%{transform:translateY(-130%)}60%,100%{transform:translateY(430%)}}
+.gs{position:absolute;inset:0;overflow:hidden;clip-path:inset(0 100% 0 0);z-index:0;cursor:zoom-in}
+.gal[data-d="-1"] .gs:not(.on):not(.out){clip-path:inset(0 0 0 100%)}
+.gs.out{clip-path:inset(0);z-index:1}
+.gs.on{clip-path:inset(0);z-index:2;transition:clip-path 1.1s cubic-bezier(.76,0,.2,1)}
+.gs img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.2);pointer-events:none}
+.gs.on img,.gs.out img{animation:kb 8s ease-out forwards}
+@keyframes kb{from{transform:scale(1.2) translateX(2%)}to{transform:scale(1.02) translateX(0)}}
+.gs::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(17,17,17,.8),transparent 55%);pointer-events:none}
+.gc{position:absolute;left:clamp(18px,3vw,38px);right:clamp(70px,9vw,120px);bottom:clamp(26px,4vw,44px);z-index:3;color:#fff;pointer-events:none}
+.gc>div{overflow:hidden;padding-bottom:4px}
+.gc .k{display:block;font:500 11px 'DM Mono',monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--accent2)}
+.gc h3{font-family:'Libre Baskerville',serif;font-size:clamp(1.15rem,2.6vw,2.2rem);line-height:1.2;margin-top:6px}
+.gc .k,.gc h3{transform:translateY(120%);transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.gs.on .gc .k{transform:none;transition-delay:.6s}.gs.on .gc h3{transform:none;transition-delay:.72s}
+.gnum{position:absolute;top:22px;left:24px;z-index:5;font:500 11px 'DM Mono',monospace;color:#fff;letter-spacing:.14em;mix-blend-mode:difference}
+.gnav{position:absolute;top:50%;transform:translateY(-50%);z-index:5;width:46px;height:46px;border:1px solid rgba(255,253,247,.7);color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:18px;background:rgba(17,17,17,.25);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);transition:background .25s}
+.gnav:hover{background:var(--accent)}.gnav.p{left:22px}.gnav.n{right:22px}
+.gbar{position:absolute;left:0;right:0;bottom:0;height:3px;background:rgba(255,253,247,.25);z-index:5}
+.gbar i{display:block;height:100%;background:var(--accent2);transform-origin:left;transform:scaleX(0)}
+.gthumbs{position:relative;display:flex;gap:10px;margin-top:14px;overflow-x:auto;padding:4px 4px 8px}
+.gth{flex:none;width:clamp(90px,12vw,150px);aspect-ratio:16/10;border:1px solid var(--line);overflow:hidden;opacity:.55;filter:grayscale(1);transition:opacity .3s,filter .3s}
+.gth img{width:100%;height:100%;object-fit:cover;display:block}
+.gth:hover{opacity:1}.gth.on{opacity:1;filter:none;outline:2px solid var(--accent);outline-offset:2px}
+.gdemo{position:absolute;top:18px;right:20px;z-index:5;max-width:60%;background:var(--accent);color:#fff;padding:6px 10px;font:500 10px/1.4 'DM Mono',monospace;letter-spacing:.1em;text-transform:uppercase}
+.gempty{padding:60px 20px;text-align:center;font:500 12px/1.8 'DM Mono',monospace;border:1px dashed var(--line);color:var(--muted)}
 /* edu band */
 .edu{border-block:4px double var(--line);padding:30px 0}
 .edu-g{display:grid;grid-template-columns:.5fr 1.5fr .6fr;gap:24px;align-items:center}
@@ -156,7 +214,7 @@ header,main,footer{position:relative;z-index:1}
 footer{background:var(--ink);color:var(--paper)}
 .ft{font-family:'Libre Baskerville',serif;font-size:clamp(2.6rem,7.6vw,7.6rem);line-height:.98;letter-spacing:-.06em;margin-top:24px}
 .ft em{color:var(--accent2)}
-.ft-top{display:grid;grid-template-columns:1.5fr .5fr;gap:clamp(30px,6vw,80px);padding-bottom:80px;border-bottom:1px solid rgba(244,241,232,.4)}
+.ft-top{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(30px,6vw,80px);padding-bottom:80px;border-bottom:1px solid rgba(244,241,232,.4)}
 .ft-top p{font-size:14px;line-height:1.85;color:var(--soft);margin-bottom:26px}
 .mail{display:flex;justify-content:space-between;align-items:center;gap:10px;border:1px solid var(--paper);padding:18px 22px;font:800 11px 'Plus Jakarta Sans',sans-serif;text-transform:uppercase;letter-spacing:.16em;transition:background .25s,color .25s}.mail:hover{background:var(--paper);color:var(--ink)}
 .ftg{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:34px;padding:46px 0;border-bottom:1px solid rgba(244,241,232,.4)}
@@ -172,10 +230,105 @@ footer{background:var(--ink);color:var(--paper)}
 .cur-dot,.cur-ring{position:fixed;left:0;top:0;pointer-events:none;border-radius:50%;z-index:10000;transform:translate(-50%,-50%);opacity:0}
 .cur-dot{width:7px;height:7px;background:var(--accent)}.cur-ring{width:34px;height:34px;border:1px solid var(--ink)}
 @media(max-width:1000px){.hero-grid{grid-template-columns:1fr}.hero-main{padding:40px 0 30px;border-right:0}.hero-side{border-top:1px solid var(--line);padding:30px 0}.about-g,.g2,.ft-top,.edu-g{grid-template-columns:1fr}.pw,.stick{position:static}.caps{grid-template-columns:repeat(2,1fr)}.cap:nth-child(2){border-right:0}.cap:nth-child(-n+2){border-bottom:1px solid var(--line)}.ftg{grid-template-columns:1fr 1fr}#grid{grid-template-columns:repeat(2,minmax(0,1fr))}.cg{grid-template-columns:repeat(2,minmax(0,1fr))}.ti{grid-template-columns:130px 1fr;gap:20px}.links{display:none}}
-@media(max-width:700px){.wrap{width:calc(100% - 28px)}.cols2,.abt{grid-template-columns:1fr}.cols2 .r,.abt .r{border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:22px}.pgrid{grid-template-columns:1fr}.card.w2{grid-column:auto}.sk,.oth{grid-template-columns:1fr}.sl{columns:1}.soc{grid-template-columns:repeat(2,1fr)}.soc a:nth-child(2){border-right:0}.soc a:nth-child(-n+2){border-bottom:1px solid var(--line)}.ti{grid-template-columns:1fr;gap:8px}.td{color:var(--accent)}.win iframe{height:420px!important}.soft .lab{width:100%}.repo{padding:16px}.strip{justify-content:center;text-align:center}.edu-g .rr{text-align:left!important}}
+@media(max-width:700px){.wrap{width:calc(100% - 28px)}.cols2,.abt{grid-template-columns:1fr}.cols2 .r,.abt .r{border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:22px}.pgrid{grid-template-columns:1fr}.card.w2{grid-column:auto}.gal{aspect-ratio:4/3}.gnav{width:38px;height:38px}.gnav.p{left:12px}.gnav.n{right:12px}.sk,.oth{grid-template-columns:1fr}.sl{columns:1}.soc{grid-template-columns:repeat(3,1fr)}.soc a:nth-child(3n){border-right:0}.soc a:nth-child(-n+3){border-bottom:1px solid var(--line)}.ti{grid-template-columns:1fr;gap:8px}.td{color:var(--accent)}.win iframe{height:420px!important}.soft .lab{width:100%}.repo{padding:16px}.strip{justify-content:center;text-align:center}.edu-g .rr{text-align:left!important}}
 @media(max-width:520px){#grid{grid-template-columns:1fr}.cg{grid-template-columns:1fr}.ftg{grid-template-columns:1fr}.caps{grid-template-columns:1fr}.cap{border-right:0;border-bottom:1px solid var(--line)}}
+/* ===== MOBILE: padat, tanpa kartu satu layar penuh ===== */
+@media(max-width:700px){
+html{scroll-padding-top:56px}
+.pad{padding:38px 0}
+.sec-h{margin-bottom:20px;gap:8px}
+.sh{font-size:clamp(1.65rem,8vw,2.2rem);margin-top:8px;letter-spacing:-.04em}
+.sub{margin-top:10px;font-size:13px;line-height:1.65;max-width:none}
+.g2{gap:16px}
+.hint{display:block;margin:8px 0 8px;text-align:right;font:500 10px 'DM Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+/* header + nav satu baris */
+.strip{padding:10px 0 8px;font-size:9.5px;letter-spacing:.1em}.strip span:nth-child(2){display:none}
+.masthead{padding:14px 0}
+.mt{font-size:9vw}
+.mh{gap:10px}.mh-r p.tg{font-size:.95rem;line-height:1.5}.mh-r p.rl{margin-top:8px;font-size:10px;letter-spacing:.1em}
+.navbar .in{flex-wrap:nowrap;gap:8px;padding:8px 0}
+.links{display:flex;flex:1;min-width:0;gap:16px;font-size:10.5px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.links::-webkit-scrollbar{display:none}
+.nav-r{margin-left:0;flex:none}.btn.sm{margin-left:2px;padding:8px 11px;font-size:10.5px;letter-spacing:.08em}
+.ticker{display:none}
+/* hero */
+.hero-main{padding:20px 0 18px}
+.headline{font-size:clamp(1.8rem,8.4vw,2.4rem);margin-top:12px;line-height:1.05}
+.cols2{margin-top:14px;gap:12px}.cols2 p{font-size:13.5px;line-height:1.7}.cols2 .r{padding-top:12px}
+.dropcap:first-letter{font-size:3.2rem;padding:4px 8px 0 0}
+.stamp{margin-bottom:8px;font-size:10px;padding:4px 9px}.openp{font-size:.95rem;line-height:1.55}
+.minfo{margin-top:10px;font-size:10.5px;gap:3px}
+.reel{height:120px;margin-top:16px}
+.soc{margin-top:14px}.soc a{padding:11px 4px;font-size:9.5px;letter-spacing:.06em;gap:5px}.soc .ic{width:18px;height:18px}
+.hero-side{padding:16px 0}
+.fig{margin-bottom:12px}.fig canvas{height:160px}
+.gl{padding-bottom:12px;margin-bottom:12px}.gl h2{font-size:1.05rem;margin-top:4px}.gl p{font-size:12px;margin-top:4px;line-height:1.55}
+/* about: foto kecil di samping nama */
+.about-g{gap:14px;padding-bottom:22px}
+.pw{display:flex;gap:12px;align-items:flex-end}
+.pbox{flex:0 0 96px}.profile{aspect-ratio:1/1.15}
+.pcap{flex:1;flex-direction:column;border-top:0;margin:0;padding:0 0 2px;gap:2px;font-size:10px}
+.abt{margin-top:10px;gap:12px}.abt p{font-size:13.5px;line-height:1.7}.abt p+p{margin-top:10px}
+.abt .r{padding-top:12px}.quote{font-size:1.05rem;line-height:1.4}.pr{margin-top:8px}
+.kv{margin-top:12px;gap:8px}.kv strong{font-size:1rem}
+.caps{grid-template-columns:repeat(2,1fr)}
+.cap{padding:12px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.cap:nth-child(even){border-right:0}.cap:nth-child(n+3){border-bottom:0}
+.cap h3{font-size:1rem;margin-top:3px}.cap p{font-size:11.5px;margin-top:4px;line-height:1.5}
+/* experience */
+.ti{padding:14px 0;gap:4px}
+.td{display:flex;flex-wrap:wrap;gap:0 8px;font-size:10.5px;line-height:1.5}.td br{display:none}
+.ti .nl{margin-bottom:5px!important}
+.tt{font-size:1.05rem;line-height:1.3}.org{margin-top:4px;font-size:12px}
+.ti ul{margin-top:8px;gap:3px}.ti li{font-size:12.5px;line-height:1.55;padding-left:14px}.ti li::before{top:.75em}
+.ti p.x{font-size:12.5px;margin-top:8px;line-height:1.6}
+.lnk.vis{margin-top:8px}
+.pv{margin-top:12px}.pvf{aspect-ratio:16/11}.pvn{display:none}
+section.wrap[style*="clamp(50px"]{padding:22px 0!important}
+.edu{padding:14px 0}.edu-g{gap:6px}.edu h2{font-size:1.2rem}.edu-b{margin-top:10px;padding-top:10px;font-size:12px;gap:6px}
+/* proyek + repo: geser horizontal */
+.pgrid,#grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;border:0;margin:0 -14px;padding:0 14px 8px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.pgrid::-webkit-scrollbar,#grid::-webkit-scrollbar{display:none}
+.pgrid,#grid{scroll-padding:0 14px}
+.sec-h+.hint{margin-top:-8px}
+.pgrid .card{flex:0 0 82%;scroll-snap-align:start;border:1px solid var(--line);padding:14px}
+.card h3{font-size:1.1rem;margin-top:10px}.card p{font-size:12.5px;line-height:1.6;margin-top:8px}
+.card .tags{margin-top:12px;gap:5px}.tag{font-size:9.5px;padding:3px 7px}
+.feed{margin-top:34px}.feed-h{padding-bottom:10px}.feed-h h3{font-size:1.25rem;margin-top:6px}
+.repo{flex:0 0 72%;scroll-snap-align:start;border:1px solid var(--line);padding:14px}
+.repo h3{font-size:1rem;margin:8px 0 6px}.repo p{min-height:0;font-size:12px;line-height:1.55}.repo .go{margin-top:10px;padding-top:8px}
+/* galeri */
+.gtabs{margin-bottom:12px}.gtab{padding:7px 11px;font-size:10px}
+.gthumbs{margin-top:8px;gap:6px}.gth{width:64px}
+/* skills sebagai chip */
+.sk .card{padding:14px}
+.sl{columns:auto;display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
+.sl li{break-inside:auto;border:1px solid var(--soft);padding:3px 8px;font-size:11px}
+.soft{margin-top:22px;padding:14px 0;gap:8px}.soft .lab{margin-bottom:2px}
+/* window / iframe */
+.win iframe{height:320px!important}.wbar{padding:8px 10px;font-size:10px}
+.sec-h[style*="padding-bottom:28px"]{padding-bottom:14px!important}
+.g2[style*="margin-bottom:50px"]{margin-bottom:20px!important}
+.oth{grid-template-columns:repeat(3,1fr);margin-bottom:0}
+.oth>div{padding:12px 10px}.oth h3{font-size:.95rem;margin-top:4px}.oth p{font-size:11px;margin-top:4px;line-height:1.45}
+.cg{grid-template-columns:repeat(2,minmax(0,1fr))}
+.cg>div{padding:10px 12px}.cg h3{font-size:12px;line-height:1.4;margin-top:4px}.cg p{font-size:10.5px;margin-top:2px}
+.win[style*="margin-top:70px"]{margin-top:24px!important}
+/* footer */
+footer .pad{padding:34px 0 0}
+.ft{font-size:clamp(2rem,10vw,2.8rem);margin-top:10px}
+.ft-top{gap:16px;padding-bottom:26px}.ft-top p{font-size:13px;margin-bottom:12px;line-height:1.6}
+.waf{gap:8px}.waf input,.waf textarea{padding:10px 12px}
+.mail{padding:13px 16px}
+.ftg{grid-template-columns:1fr 1fr;padding:22px 0;gap:16px}.ftg>div:first-child{grid-column:1/-1}
+.ftg h4{margin-bottom:8px}.ftg li{margin-bottom:6px}.ftg p{margin-top:6px}
+.fb{padding:14px 0 70px;font-size:9px}
+/* tombol melayang */
+.wa-fab{right:12px;bottom:12px;width:46px;height:46px}.wa-fab .ic{width:24px;height:24px}
+.mus{left:12px;bottom:12px}#musicToggle{width:40px;height:40px}
+}
 @media(pointer:coarse){.cur-dot,.cur-ring{display:none}}
-@media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.ticker-track{animation:none}}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.ticker-track{animation:none}.gal::after{display:none}.gs img{animation:none!important}.wa-fab::before{display:none}}
 </style>
 </head>
 <body>
@@ -188,13 +341,13 @@ footer{background:var(--ink);color:var(--paper)}
   <div class="masthead">
     <div class="mh">
       <div aria-label="Hafiidh Yupiza Ramadhani"><div class="mt split">HAFIIDH</div><div class="mt split accent">YUPIZA RAMADHANI.</div></div>
-      <div class="mh-r"><p class="tg" data-i="tagline"></p><p class="rl">Full-Stack Developer · UI/UX · Creative Technology</p></div>
+      <div class="mh-r"><p class="tg" data-i="tagline"></p><p class="rl" data-i="heroRole"></p></div>
     </div>
   </div>
 </header>
 <div class="navbar" id="nav" data-stage="0">
   <div class="wrap in">
-    <nav class="links"><a href="#about" class="nav-link" data-i="nAbout"></a><a href="#experience" class="nav-link" data-i="nExp"></a><a href="#projects" class="nav-link" data-i="nProj"></a><a href="#skills" class="nav-link" data-i="nSkill"></a><a href="#design" class="nav-link" data-i="nDesign"></a><a href="#certifications" class="nav-link" data-i="nCred"></a></nav>
+    <nav class="links"><a href="#about" class="nav-link" data-i="nAbout"></a><a href="#experience" class="nav-link" data-i="nExp"></a><a href="#projects" class="nav-link" data-i="nProj"></a><a href="#gallery" class="nav-link" data-i="nGal"></a><a href="#skills" class="nav-link" data-i="nSkill"></a><a href="#design" class="nav-link" data-i="nDesign"></a><a href="#certifications" class="nav-link" data-i="nCred"></a></nav>
     <div class="nav-r"><button id="langID" class="lang-btn" aria-label="Bahasa Indonesia">ID</button><span class="mono" style="font-size:10px">/</span><button id="langEN" class="lang-btn" aria-label="English">EN</button><a href="mailto:hafiidhyrama@gmail.com" class="btn sm solid mag" data-i="nContact"></a></div>
   </div>
   <div class="ticker" aria-hidden="true"><div class="ticker-track" id="tick"></div></div>
@@ -207,16 +360,18 @@ footer{background:var(--ink);color:var(--paper)}
       <div class="nl hf" data-i="profile"></div>
       <h1 class="headline" data-i="h1"></h1>
       <div class="cols2">
-        <div class="hf"><p class="dropcap" data-i="heroP1"></p><p data-i="heroP2"></p></div>
+        <div class="hf"><div class="lab accent heroRole" data-i="heroRole"></div><p class="dropcap" data-i="heroP1"></p></div>
         <div class="r hf"><div class="stamp" data-i="avail"></div><p class="openp" data-i="openP"></p>
           <div class="minfo"><div data-i="loc"></div><div data-i="eduLine"></div><div>GPA — <span class="count" data-n="3.79">3.79</span> / 4.00</div></div></div>
       </div>
       <div class="reel"><video autoplay muted loop playsinline><source src="hero.mp4" type="video/mp4"></video><span class="lab">Showreel</span></div>
       <div class="soc">
-        <a href="https://github.com/Fiidhanz" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://linkedin.com/in/hafiidh-yupiza-ramadhani-23506b213" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="https://instagram.com/upza.sign_" target="_blank" rel="noopener">Instagram</a>
-        <a href="https://drive.google.com/file/d/167sd8Yh95deegFYgDUeb_FdW3GyJYUat/view?usp=sharing" target="_blank" rel="noopener" data-i="resume"></a>
+        <a href="https://github.com/Fiidhanz" target="_blank" rel="noopener"><i data-ic="github"></i><span>GitHub</span></a>
+        <a href="https://linkedin.com/in/hafiidh-yupiza-ramadhani-23506b213" target="_blank" rel="noopener"><i data-ic="linkedin"></i><span>LinkedIn</span></a>
+        <a href="https://instagram.com/upza.sign_" target="_blank" rel="noopener"><i data-ic="instagram"></i><span>Instagram</span></a>
+        <a class="wa-link" href="https://wa.me/" target="_blank" rel="noopener"><i data-ic="whatsapp"></i><span>WhatsApp</span></a>
+        <a href="mailto:hafiidhyrama@gmail.com"><i data-ic="mail"></i><span>Email</span></a>
+        <a href="https://drive.google.com/file/d/1wPdTDSiybGi-SXb46RacFFdVtWYNuzMJ/view?usp=drive_link" target="_blank" rel="noopener"><i data-ic="cv"></i><span data-i="resume"></span></a>
       </div>
     </div>
     <aside class="hero-side">
@@ -224,7 +379,7 @@ footer{background:var(--ink);color:var(--paper)}
       <div class="nl" style="margin-bottom:22px" data-i="glance"></div>
       <div class="gl"><span class="lab" data-i="education"></span><h2 data-i="degree"></h2><p>Institut Teknologi Nasional Malang</p><p class="lab" style="color:var(--ink)" data-i="grad"></p></div>
       <div class="gl"><span class="lab" data-i="achv"></span><h2 data-i="gpaH"></h2><p data-i="pkm"></p></div>
-      <div class="gl"><span class="lab" data-i="core"></span><div class="tags" style="margin-top:12px"><span class="tag">FULL-STACK</span><span class="tag">UI/UX</span><span class="tag">AI / NLP</span><span class="tag">DATA</span><span class="tag">ANIMATION</span><span class="tag">GAME</span></div></div>
+      <div class="gl"><span class="lab" data-i="core"></span><div class="tags" style="margin-top:12px"><a class="tag" href="https://39production.github.io/39Production" target="_blank" rel="noopener" style="border-color:var(--accent);color:var(--accent)">FOUNDER · 39PRODUCTION</a><span class="tag">FULL-STACK</span><span class="tag">UI/UX</span><span class="tag">AI / NLP</span><span class="tag">DATA</span><span class="tag">ANIMATION</span><span class="tag">GAME</span></div></div>
       <div class="gl"><span class="lab" data-i="lang"></span><div style="display:flex;justify-content:space-between;margin-top:12px;font-size:13px"><span data-i="idn"></span><strong data-i="native"></strong></div><div style="display:flex;justify-content:space-between;margin-top:8px;font-size:13px"><span data-i="eng"></span><strong>TOEFL ITP 443</strong></div></div>
     </aside>
   </div>
@@ -267,12 +422,20 @@ footer{background:var(--ink);color:var(--paper)}
 <section id="projects" class="pd" data-stage="3">
   <div class="wrap pad">
     <div class="sec-h"><div><div class="nl" data-i="selected"></div><h2 class="sh" data-i="nProj"></h2></div><a href="https://github.com/Fiidhanz" target="_blank" rel="noopener" class="lnk" data-i="viewGh"></a></div>
+    <div class="hint" data-i="swipe"></div>
     <div class="pgrid" id="proj"></div>
     <div class="feed">
       <div class="feed-h"><div><div class="nl" data-i="feed"></div><h3 data-i="latest"></h3></div><span class="lab" id="apiLab" style="display:none">API / GITHUB</span></div>
-      <div id="grid"></div><div id="gh-status"></div>
+      <div class="hint" data-i="swipe"></div><div id="grid"></div><div id="gh-status"></div>
     </div>
   </div>
+</section>
+
+<section id="gallery" class="wrap pad" data-stage="3">
+  <div class="sec-h"><div><div class="nl" data-i="galL"></div><h2 class="sh" data-i="galH"></h2></div><p class="sub" style="margin:0" data-i="galP"></p></div>
+  <div class="gtabs" id="gtabs"></div>
+  <div id="gal"></div>
+  <div class="gthumbs" id="gthumbs"></div>
 </section>
 
 <section id="skills" class="wrap pad" data-stage="4">
@@ -319,12 +482,18 @@ footer{background:var(--ink);color:var(--paper)}
   <div class="wrap pad">
     <div class="ft-top">
       <div><div class="nl" style="color:#c43d61" data-i="nContact"></div><h2 class="ft" data-i="ftT"></h2></div>
-      <div style="align-self:end"><p data-i="ftP"></p><a href="mailto:hafiidhyrama@gmail.com" class="mail mag"><span data-i="sendMail"></span><span>↗</span></a></div>
+      <div style="align-self:end"><p data-i="ftP"></p>
+        <form id="waForm" class="waf" autocomplete="off">
+          <input id="waName" type="text" data-ph="waName" required>
+          <textarea id="waMsg" rows="3" data-ph="waMsgPh" required></textarea>
+          <button type="submit" class="mail wa"><span><i data-ic="whatsapp"></i><span data-i="waSend"></span></span><span>↗</span></button>
+        </form>
+        <a href="mailto:hafiidhyrama@gmail.com" class="mail mag"><span><i data-ic="mail"></i><span data-i="sendMail"></span></span><span>↗</span></a></div>
     </div>
     <div class="ftg">
       <div><div class="serif" style="font-size:1.3rem">Hafiidh Yupiza Ramadhani</div><p data-i="ftDesc"></p></div>
       <div><h4 data-i="navT"></h4><ul><li><a href="#about" data-i="nAbout"></a></li><li><a href="#experience" data-i="nExp"></a></li><li><a href="#projects" data-i="nProj"></a></li><li><a href="#skills" data-i="nSkill"></a></li><li><a href="#design" data-i="nDesign"></a></li></ul></div>
-      <div><h4 data-i="socT"></h4><ul><li><a href="https://github.com/Fiidhanz" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://linkedin.com/in/hafiidh-yupiza-ramadhani-23506b213" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="https://instagram.com/upza.sign_" target="_blank" rel="noopener">Instagram</a></li></ul></div>
+      <div><h4 data-i="socT"></h4><ul><li><a href="https://github.com/Fiidhanz" target="_blank" rel="noopener"><i data-ic="github"></i>GitHub</a></li><li><a href="https://linkedin.com/in/hafiidh-yupiza-ramadhani-23506b213" target="_blank" rel="noopener"><i data-ic="linkedin"></i>LinkedIn</a></li><li><a href="https://instagram.com/upza.sign_" target="_blank" rel="noopener"><i data-ic="instagram"></i>Instagram</a></li><li><a class="wa-link" href="https://wa.me/" target="_blank" rel="noopener"><i data-ic="whatsapp"></i>WhatsApp</a></li><li><a href="mailto:hafiidhyrama@gmail.com"><i data-ic="mail"></i>Email</a></li><li><a href="https://39production.github.io/39Production" target="_blank" rel="noopener"><i data-ic="globe"></i>39Production</a></li></ul></div>
       <div><h4 data-i="nContact"></h4><ul><li data-i="city"></li><li>Indonesia</li><li style="color:#fff">hafiidhyrama@gmail.com</li></ul></div>
     </div>
     <div class="fb"><span>© 2026 Hafiidh Yupiza Ramadhani</span><span>Development · UI/UX · Data / AI · Creative Tech</span></div>
@@ -333,6 +502,7 @@ footer{background:var(--ink);color:var(--paper)}
 
 <audio id="bgMusic" loop><source src="AKB48  どうしても君が好きだ (Doushitemo Kimiga Sukida)  [ INSTRUMENTAL ].mp3" type="audio/mpeg"></audio>
 <div class="mus"><button id="musicToggle" aria-label="Toggle music">♪̸</button><div id="musicStatus" data-i="playing"></div></div>
+<a class="wa-fab wa-link" href="https://wa.me/" target="_blank" rel="noopener" aria-label="WhatsApp"><i data-ic="whatsapp"></i><span class="wa-tip" data-i="waChat"></span></a>
 <div id="modal"><img id="modalImg" alt=""></div>
 
 <script>
@@ -340,19 +510,19 @@ footer{background:var(--ink);color:var(--paper)}
 const I={
 tagline:["Teknologi, desain, data, dan karya kreatif dirangkai menjadi solusi digital yang praktis.","Technology, design, data, and creative work assembled into practical digital solutions."],
 nAbout:["Tentang","About"],nExp:["Pengalaman","Experience"],nProj:["Proyek","Projects"],nSkill:["Keahlian","Skills"],nDesign:["Desain","Design"],nCred:["Sertifikasi","Credentials"],nContact:["Kontak","Contact"],
-profile:["Profil Profesional","Professional Profile"],
+profile:["Profil Pribadi","Personal Profile"],
 h1:["Membangun produk digital saat <em>teknologi</em> bertemu kreativitas.","Building digital products where <em>technology</em> meets creativity."],
-heroP1:["Lulusan Teknik Informatika dengan ketertarikan pada teknologi, pengembangan produk digital, dan bidang kreatif. Berpengalaman dalam pengembangan website dan aplikasi, pengolahan data, eksplorasi AI, UI/UX, desain grafis, ilustrasi digital, animasi, multimedia, dan game development.","Informatics Engineering graduate interested in technology, digital product development, and creative fields. Experienced in website and app development, data processing, AI exploration, UI/UX, graphic design, digital illustration, animation, multimedia, and game development."],
-heroP2:["Berpengalaman sebagai Full-Stack Developer pada sistem berbasis web, proyek freelance, serta mentoring, koordinasi, teamwork, dan problem solving.","Experienced as a Full-Stack Developer on web-based systems and freelance projects, plus mentoring, coordination, teamwork, and problem solving."],
-avail:["Terbuka untuk peluang","Available for opportunities"],openP:["Terbuka untuk software development, frontend/backend, full-stack, UI/UX, data/AI, dan teknologi kreatif.","Open to software development, frontend/backend, full-stack, UI/UX, data/AI, and creative technology opportunities."],
+heroP1:["Lulusan Teknik Informatika dengan minat besar dalam membangun solusi berbasis teknologi dan pengalaman digital yang kreatif. Berpengalaman dalam pengembangan aplikasi full-stack dengan berbagai bahasa pemrograman, framework, teknologi backend, dan database, serta UI/UX design, pengolahan data, pengolahan citra, dan computer vision. Juga menyukai desain grafis, produksi multimedia, animasi, dan pengembangan interaktif menggunakan Adobe Creative Suite, Unity, dan Blender.","An Informatics Engineering graduate with a strong interest in building technology-driven solutions and creative digital experiences. Experienced in full-stack application development across various programming languages, frameworks, backend technologies, and databases, alongside UI/UX design, data processing, image processing, and computer vision. Also passionate about graphic design, multimedia production, animation, and interactive development using tools such as Adobe Creative Suite, Unity, and Blender."],
+heroRole:["Software Developer & Creative Technologist","Software Developer & Creative Technologist"],swipe:["Geser →","Swipe →"],
+avail:["Terbuka untuk peluang","Available for opportunities"],openP:["Terbuka untuk peran full-stack, UI/UX, dan data/AI, maupun kolaborasi kreatif.","Open to full-stack, UI/UX, and data/AI roles, as well as creative collaborations."],
 loc:["LOKASI — MOJOKERTO, JAWA TIMUR","LOCATION — MOJOKERTO, EAST JAVA"],eduLine:["PENDIDIKAN — TEKNIK INFORMATIKA","EDUCATION — INFORMATICS ENGINEERING"],resume:["CV","Resume"],
 drag:["Seret untuk memutar","Drag to rotate"],glance:["Sekilas","At a glance"],education:["Pendidikan","Education"],degree:["S1 Teknik Informatika","B.Sc. in Informatics Engineering"],grad:["LULUS · AGUSTUS 2026","GRADUATED · AUG 2026"],
 achv:["Prestasi Akademik","Academic Achievement"],gpaH:["IPK 3.79 / 4.00","GPA 3.79 / 4.00"],
 pkm:["Peraih Insentif Program Kreativitas Mahasiswa — Artikel Ilmiah (PKM-AI), Kemendikbudristek.","Recipient of the Student Creativity Program Incentive — Scientific Article (PKM-AI), Ministry of Education, Culture, Research, and Technology."],
 core:["Bidang Utama","Core Areas"],lang:["Bahasa","Language"],idn:["Bahasa Indonesia","Indonesian"],native:["Bahasa Ibu","Native"],eng:["Bahasa Inggris","English"],
-aboutL:["Tentang","About"],aboutH:["Fondasi teknis dengan sisi kreatif.","A technical foundation with a creative side."],
-aboutP1:["Lulusan Teknik Informatika dengan pengalaman dalam pengembangan produk digital, Full-Stack Web Development, UI/UX Design, AI/NLP, dan creative technology.","Informatics Engineering graduate with experience in digital product development, Full-Stack Web Development, UI/UX Design, AI/NLP, and creative technology."],
-aboutP2:["Berpengalaman mengembangkan website dan aplikasi: frontend, backend, database, REST API, deployment, serta merancang user flow, wireframe, prototype, dan interface dengan Figma.","Experienced in building websites and apps: frontend, backend, databases, REST APIs, deployment, and designing user flows, wireframes, prototypes, and interfaces in Figma."],
+aboutL:["Tentang","About"],aboutH:["Menjelajahi Teknologi, Menciptakan Kemungkinan.","Exploring Technology, Creating Possibilities."],
+aboutP1:["Perjalanan saya di dunia teknologi tidak pernah terbatas pada satu disiplin. Lewat proyek akademik, kegiatan laboratorium multimedia, pekerjaan freelance, dan pengembangan mandiri, saya mengeksplorasi bagaimana rekayasa perangkat lunak dan disiplin kreatif dapat bekerja bersama.","My journey in technology has never been limited to a single discipline. Through academic projects, multimedia laboratory activities, freelance work, and independent development, I have explored how software engineering and creative disciplines can work together."],
+aboutP2:["Dari mengembangkan aplikasi dan mengolah data hingga membuat desain visual, animasi, dan pengalaman interaktif, saya menikmati belajar, bereksperimen, dan mengubah ide menjadi solusi yang praktis. Semangat ini juga mendorong saya mendirikan 39Production, tempat saya memadukan teknologi, kreativitas, dan hiburan melalui produk dan layanan digital.","From developing applications and working with data to creating visual designs, animations, and interactive experiences, I enjoy learning, experimenting, and turning ideas into practical solutions. This passion also led me to establish 39Production, where I aim to bring technology, creativity, and entertainment together through digital products and services."],
 quote:["“Produk yang fungsional juga harus mudah dipahami, digunakan, dan bermakna.”","“Functional products should also be understandable, usable, and meaningful.”"],principle:["— Prinsip kerja","— Working principle"],
 expL:["Riwayat Pengalaman","Work History"],expP:["Pengalaman profesional, akademik, freelance, dan operasional yang membentuk kemampuan teknis sekaligus interpersonal.","Professional, academic, freelance, and operational experience that shaped both technical and interpersonal skills."],
 gradW:["LULUS","GRADUATED"],gradD:["Agustus 2026","Aug 2026"],selected:["Karya Pilihan","Selected Work"],viewGh:["Lihat GitHub →","View GitHub →"],feed:["Feed Repository Langsung","Live Repository Feed"],latest:["Repository GitHub Terbaru","Latest GitHub Repositories"],
@@ -361,14 +531,28 @@ designP:["Studi desain UI/UX yang mengeksplorasi interface, struktur informasi, 
 illH:["Desain & Ilustrasi","Design & Illustration"],illP:["Galeri visual, ilustrasi, animasi, dan multimedia di Google Drive.","A visual, illustration, animation, and multimedia gallery on Google Drive."],openArc:["Buka Arsip →","Open Archive →"],
 otherL:["Karya Lainnya","Other Works"],otherH:["Di Luar Software","Beyond Software"],certH:["Sertifikasi","Certifications"],certP:["Sertifikasi dan pelatihan yang tercantum pada CV profesional.","Certifications and training listed in the professional CV."],
 ftT:["Mari membangun sesuatu yang <em>bermakna.</em>","Let’s build something <em>meaningful.</em>"],
-ftP:["Terbuka untuk peluang di software development, frontend/backend, full-stack, UI/UX, AI/data, dan creative technology.","Open to opportunities in software development, frontend/backend, full-stack, UI/UX, AI/data, and creative technology."],
-sendMail:["Kirim Email","Send Email"],ftDesc:["Lulusan Teknik Informatika yang berfokus pada produk digital, development, desain, data, dan creative technology.","Informatics Engineering graduate focused on digital products, development, design, data, and creative technology."],
+ftP:["Punya proyek, peran, atau ide kolaborasi? Hubungi saya lewat WhatsApp atau email.","Have a project, role, or collaboration in mind? Reach out on WhatsApp or by email."],
+sendMail:["Kirim Email","Send Email"],ftDesc:["Developer, desainer, dan creative technologist dari Mojokerto, Indonesia.","Developer, designer, and creative technologist from Mojokerto, Indonesia."],
 navT:["NAVIGASI","NAVIGATION"],socT:["SOSIAL","SOCIAL"],city:["Mojokerto, Jawa Timur","Mojokerto, East Java"],playing:["Sedang Diputar","Now Playing"],
 loading:["Memuat repository...","Loading repositories..."],ghErr:["Gagal memuat repository GitHub.","Failed to load GitHub repositories."],noDesc:["Tanpa deskripsi.","No description available."],viewRepo:["Lihat Repository →","View Repository →"]
 };
+Object.assign(I,{
+galL:["Galeri Foto","Photo Gallery"],galH:["Dokumentasi Visual","Visual Documentation"],
+galP:["Dokumentasi foto kegiatan pengalaman dan proyek, bergeser otomatis. Arahkan kursor untuk jeda, klik foto untuk memperbesar.","Photo documentation of experience activities and projects, sliding automatically. Hover to pause, click a photo to enlarge."],
+nGal:["Galeri","Gallery"],tabAll:["Semua","All"],tabExp:["Pengalaman","Experience"],tabProj:["Proyek","Projects"],
+galDemo:["MODE CONTOH · foto belum terbaca — taruh file sejajar index.html","SAMPLE MODE · no photos found — put files next to index.html"]
+});
+Object.assign(I,{
+waMsg:["Halo Hafiidh, saya melihat portfolio Anda dan ingin berdiskusi.","Hello Hafiidh, I saw your portfolio and would like to get in touch."],
+waChat:["Chat via WhatsApp","Chat on WhatsApp"],waName:["Nama Anda","Your name"],waMsgPh:["Tulis pesan Anda…","Write your message…"],waSend:["Kirim via WhatsApp","Send via WhatsApp"],
+openSite:["Buka Situs ↗","Open Site ↗"],pvNote:["Pratinjau langsung. Jika tidak tampil, buka situs langsung.","Live preview. If it doesn’t load, open the site directly."]
+});
+I.visit=["Kunjungi Website →","Visit Website →"];I.found=["Founder 39Production","Founder of 39Production"];
 const HTMLK=new Set(["h1","ftT"]);
 const CAPS=[["Pengembangan","Development","Frontend, backend, API, database, debugging.","Frontend, backend, APIs, databases, debugging."],["UI / UX","UI / UX","Wireframe, user flow, prototype, interface.","Wireframes, user flows, prototypes, interfaces."],["Data / AI","Data / AI","NLP, similarity, pengolahan & analisis data.","NLP, similarity, data processing and analysis."],["Kreatif","Creative","Desain grafis, animasi, multimedia, game.","Graphic design, animation, multimedia, games."]];
+
 const EXP=[
+{d:"Present",p:"",l:"Founder",u:"https://39production.github.io/39Production",pv:"https://39production.github.io/39Production",t:["Founder — Digital Production House","Founder — Digital Production House"],o:["39Production","39Production"],b:[["Mendirikan dan memimpin 39Production, creative digital production house untuk teknologi, desain, multimedia, dan hiburan.","Founded and lead 39Production, a creative digital production house for technology, design, multimedia, and entertainment."],["Layanan: pengembangan web, desain UI/UX, animasi, pengembangan game, produksi multimedia, dan produksi hiburan.","Services: web development, UI/UX design, animation, game development, multimedia production, and entertainment production."],["Mengelola arah kreatif, koordinasi tim, dan pengerjaan proyek dari ide hingga rilis.","Managing creative direction, team coordination, and project delivery from concept to release."]]},
 {d:"Sep 2022 — Jun 2025",p:"Malang",l:"ITN Malang",t:["Asisten Laboratorium / Koordinator Praktikum PCD","Multimedia & PCD Laboratory Assistant / Practicum Coordinator"],o:["Laboratorium Multimedia dan PCD","Multimedia and PCD Laboratory"],b:[["Membimbing mahasiswa dalam praktikum dan membantu kendala teknis.","Guided students during practicums and assisted with technical issues."],["Mengkoordinasikan pembagian tugas asisten dan jadwal.","Coordinated assistant assignments and scheduling."],["Memantau hasil pekerjaan dan memastikan kegiatan sesuai prosedur.","Monitored work results and ensured procedures were followed."],["Memimpin dan mengarahkan tim asisten.","Led and directed the assistant team."]]},
 {d:"Feb 2025 — Mar 2025",p:"Malang",l:"Internship",t:["Full-Stack Developer Intern","Full-Stack Developer Intern"],o:["Toko Surya Elektrik","Toko Surya Elektrik"],b:[["Mengembangkan sistem CRM berbasis web.","Developed a web-based CRM system."],["Menangani frontend, backend, dan integrasi database.","Handled frontend, backend, and database integration."],["Debugging, testing, dan perbaikan error.","Debugging, testing, and error fixing."],["Berkolaborasi dalam implementasi fitur dan penyelesaian masalah teknis.","Collaborated on feature implementation and technical problem solving."]]},
 {d:"Sep 2024 — Present",p:"Freelance",l:"Independent",t:["Freelance Developer","Freelance Developer"],o:null,b:[["Mengerjakan proyek website, aplikasi, UI/UX, animasi, multimedia, dan game.","Worked on website, app, UI/UX, animation, multimedia, and game projects."],["Menganalisis kebutuhan dan menentukan solusi teknis.","Analyzed requirements and determined technical solutions."],["Menangani proses dari komunikasi, pengerjaan, revisi, hingga selesai.","Handled the process from communication and development to revisions and delivery."],["Merancang user flow, wireframe, prototype, dan interface di Figma.","Designed user flows, wireframes, prototypes, and interfaces in Figma."]]},
@@ -387,12 +571,129 @@ const SK=[["01 / PROGRAMMING & WEB","Python,PHP,JavaScript,TypeScript,HTML,CSS,R
 const SOFT="PROBLEM SOLVING,CRITICAL THINKING,COMMUNICATION,TEAMWORK,LEADERSHIP,COORDINATION,MENTORING,ADAPTABILITY,TIME MANAGEMENT".split(",");
 const OTH=[["Game",["Unity, gameplay, dan elemen interaktif.","Unity, gameplay, and interactive elements."]],["Animation",["2D, 3D, motion, visual storytelling.","2D, 3D, motion, and visual storytelling."]],["Visual",["Ilustrasi, grafis, dan multimedia.","Illustration, graphics, and multimedia."]]];
 const CERT=[[["Belajar Dasar Pemrograman Web","Web Programming Basics"],"Dicoding"],["Wireframing in UI/UX Design","MySkill"],["Google Cloud Built with AI","Google Developer Group"],["Python Programming","Indonesia AI"],["Public Speaking Training","B1GFAIR UMM"],["Entrepreneurship Training","B1GFAIR UMM"],["Career Preparation Training","B1GFAIR UMM"],["Content Creator Seminar","B1GFAIR UMM"],["International Youth Goals","B1GFAIR UMM"],["3D Animation Workshop","Himpunan Mahasiswa Informatika ITN Malang"]];
-const TICK="FULL-STACK DEVELOPER|UI/UX DESIGN|AI / NLP|DATA|2D & 3D ANIMATION|GAME DEVELOPMENT|OPEN TO WORK|GPA 3.79".split("|");
+const TICK="FOUNDER · 39PRODUCTION|FULL-STACK DEVELOPER|UI/UX DESIGN|AI / NLP|DATA|2D & 3D ANIMATION|GAME DEVELOPMENT|OPEN TO WORK|GPA 3.79".split("|");
 
-let lang=0;try{lang=localStorage.getItem("lang")==="en"?1:0}catch(e){}
-let repos=null,ghState="loading";
+let lang=1;try{lang=localStorage.getItem("lang")==="id"?0:1}catch(e){}
+let repos=null,ghState="loading",galOK=[],galLoaded=false,gIdx=0,gFilter="all",gEl=0,gDir=1,gPause=false,gInView=true,gTimer;
 const $=s=>document.querySelector(s),pick=v=>Array.isArray(v)?v[lang]:v,pad=n=>String(n).padStart(2,"0");
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+/* ============ IKON + WHATSAPP ============ */
+/* >>> ISI NOMOR WHATSAPP DI SINI (format internasional tanpa + atau spasi, mis. "6281234567890") <<< */
+const WA_NUMBER="6281217504730";
+const waURL=t=>"https://wa.me/"+WA_NUMBER+"?text="+encodeURIComponent(t);
+const ICON={
+github:'<svg class="ic f" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.76 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.7 5.4-5.27 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>',
+linkedin:'<svg class="ic f" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.5h4V21H3V9.5Zm6.5 0h3.8v1.6h.06c.53-1 1.82-2.06 3.75-2.06 4 0 4.74 2.64 4.74 6.07V21h-4v-5.07c0-1.21-.02-2.77-1.69-2.77-1.69 0-1.95 1.32-1.95 2.68V21h-4V9.5Z"/></svg>',
+instagram:'<svg class="ic s" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".7" fill="currentColor"/></svg>',
+whatsapp:'<svg class="ic s" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.6-4.8A9 9 0 1 1 8 19.5L3 21Z"/><path d="M9 8.2c-.4 2.6 2.7 6.3 6 6.8l1.2-1.4-2.2-1.1-.9.8c-.9-.4-1.8-1.3-2.2-2.2l.8-.9-1.1-2.2L9 8.2Z"/></svg>',
+mail:'<svg class="ic s" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>',
+globe:'<svg class="ic s" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.8 3.9 5.8 3.9 9s-1.3 6.2-3.9 9c-2.6-2.8-3.9-5.8-3.9-9S9.4 5.8 12 3Z"/></svg>',
+cv:'<svg class="ic s" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/><path d="M10 13h6M10 17h6"/></svg>'
+};
+function fitPreviews(){document.querySelectorAll(".pvf").forEach(b=>{const f=b.querySelector("iframe");if(f&&b.clientWidth)f.style.transform="scale("+(b.clientWidth/1280)+")"})}
+addEventListener("resize",fitPreviews);addEventListener("load",fitPreviews);
+
+/* ============ GALERI FOTO (auto-slide) ============
+   Foto diletakkan SEJAJAR dengan index.html (satu folder). Ubah PHOTO_DIR kalau mau pakai subfolder, mis. "foto/".
+   src = nama file TANPA ekstensi (otomatis dicoba .jpg .jpeg .png .webp), atau lengkap dengan ekstensi.
+   c: "exp" (pengalaman) atau "proj" (proyek). t = judul [ID, EN], s = keterangan [ID, EN].
+   Tanpa daftar pun bisa: beri nama foto exp-1.jpg, exp-2.jpg ... atau proj-1.jpg, proj-2.jpg ... (sampai 12) dan akan terbaca otomatis.
+   Foto yang file-nya tidak ada dilewati otomatis. */
+const PHOTO_DIR="",EXTS=["jpg","jpeg","png","webp","JPG","JPEG","PNG"];
+const GAL=[
+{src:"exp-39production",c:"exp",t:["Founder 39Production","Founder of 39Production"],s:["Digital Production House","Digital Production House"]},
+{src:"exp-lab-multimedia",c:"exp",t:["Asisten Laboratorium Multimedia & PCD","Multimedia & PCD Laboratory Assistant"],s:["ITN Malang","ITN Malang"]},
+{src:"exp-surya-elektrik",c:"exp",t:["Full-Stack Developer Intern","Full-Stack Developer Intern"],s:["Toko Surya Elektrik","Toko Surya Elektrik"]},
+{src:"exp-freelance-sistem-kasir",c:"exp",t:["Freelance Developer","Freelance Web Developer"],s:["Independent","Independent"]},
+{src:"exp-mentor",c:"exp",t:["Pembimbing Capstone and Trial Class Project","Capstone And Trial Class Project Mentor"],s:["ITN Malang","ITN Malang"]},
+{src:"exp-uiux-freelance",c:"exp",t:["Freelance UI/UX Design","Freelance UI/UX Design"],s:["Freelance 39Production","39 Production"]},
+{src:"exp-warung",c:"exp",t:["Asisten Operasional Usaha Keluarga","Family Business Operations Assistant"],s:["Warung RizYanti","Warung RizYanti"]},
+{src:"proj-recommender",c:"proj",t:["Sistem Rekomendasi Konten Media Sosial","Social Media Content Recommendation System"],s:["AI / Web","AI / Web"]},
+{src:"proj-erp",c:"proj",t:["ERP Web System","ERP Web System"],s:["Web System","Web System"]},
+{src:"proj-pirates-puzzle",c:"proj",t:["Pirates Puzzle Quest","Pirates Puzzle Quest"],s:["Game","Game"]},
+{src:"proj-animation",c:"proj",t:["Proyek Animasi 2D & 3D","2D & 3D Animation Projects"],s:["Motion","Motion"]},
+{src:"proj-uiux",c:"proj",t:["Proyek Desain UI/UX","UI/UX Design Projects"],s:["UI / UX","UI / UX"]}
+];
+const GDUR=5000;
+const gList=()=>galOK.filter(g=>gFilter==="all"||g.c===gFilter);
+function phSVG(label){
+  let g="";for(let x=0;x<=800;x+=40)g+=`<line x1='${x}' y1='0' x2='${x}' y2='600'/>`;for(let y=0;y<=600;y+=40)g+=`<line x1='0' y1='${y}' x2='800' y2='${y}'/>`;
+  const t=String(label).replace(/[<>&'"]/g,"").toUpperCase();
+  return "data:image/svg+xml;utf8,"+encodeURIComponent(`<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'><rect width='800' height='450' fill='#ebe7dc'/><g stroke='#bcb7ac' stroke-width='1'>${g}</g><circle cx='400' cy='185' r='80' fill='none' stroke='#8f1835' stroke-width='2' stroke-dasharray='10 8'/><rect x='345' y='130' width='110' height='110' fill='none' stroke='#111' stroke-width='2'/><path d='M345 240 L400 175 L428 207 L455 165 L455 240 Z' fill='#8f1835' opacity='.85'/><text x='400' y='320' font-family='monospace' font-size='20' text-anchor='middle' fill='#111' letter-spacing='3'>${t}</text></svg>`);
+}
+let galDemo=false;
+function tryLoad(base){
+  return new Promise(res=>{
+    const list=/\.(jpe?g|png|webp|gif|avif)$/i.test(base)?[base]:EXTS.map(e=>base+"."+e);let i=0;
+    const next=()=>{if(i>=list.length)return res(null);const u=PHOTO_DIR+list[i++],im=new Image();im.onload=()=>res(u);im.onerror=next;im.src=u};
+    next();
+  });
+}
+async function loadGallery(){
+  const auto=[];
+  for(let n=1;n<=12;n++){
+    auto.push({src:"exp-"+n,c:"exp",t:["Dokumentasi Pengalaman "+n,"Experience Documentation "+n],s:["Foto "+pad(n),"Photo "+pad(n)],auto:1});
+    auto.push({src:"proj-"+n,c:"proj",t:["Dokumentasi Proyek "+n,"Project Documentation "+n],s:["Foto "+pad(n),"Photo "+pad(n)],auto:1});
+  }
+  const items=GAL.concat(auto);
+  const urls=await Promise.all(items.map(g=>tryLoad(g.src)));
+  galOK=items.map((g,i)=>urls[i]?Object.assign({},g,{url:urls[i]}):null).filter(Boolean);
+  galDemo=false;
+  if(!galOK.length){galDemo=true;galOK=GAL.map(g=>Object.assign({},g,{url:phSVG(g.src)}))}
+  galLoaded=true;renderGallery();
+}
+function renderGallery(){
+  const root=$("#gal"),tabs=$("#gtabs"),th=$("#gthumbs");if(!root||!galLoaded)return;
+  
+  const cnt=c=>galOK.filter(g=>g.c===c).length;
+  const T=[["all",I.tabAll[lang],galOK.length],["exp",I.tabExp[lang],cnt("exp")],["proj",I.tabProj[lang],cnt("proj")]].filter(t=>t[2]);
+  if(!T.some(t=>t[0]===gFilter))gFilter="all";
+  tabs.innerHTML=T.length>2?T.map(t=>`<button class="gtab${t[0]===gFilter?" on":""}" data-f="${t[0]}">${t[1]}<sup>${pad(t[2])}</sup></button>`).join(""):"";
+  const list=gList();gIdx=Math.min(gIdx,list.length-1);
+  const tag=g=>g.c==="exp"?I.tabExp[lang]:I.tabProj[lang];
+  root.className="gal";root.dataset.d=gDir;
+  root.innerHTML=list.map((g,i)=>`<div class="gs${i===gIdx?" on":""}"><img src="${esc(g.url)}" alt="${esc(g.t[lang])}" draggable="false"><div class="gc"><div><span class="k">${tag(g)} · ${esc(g.s[lang])}</span><h3>${esc(g.t[lang])}</h3></div></div></div>`).join("")
+    +(list.length>1?`<button class="gnav p" aria-label="Prev">←</button><button class="gnav n" aria-label="Next">→</button>`:"")
+    +(galDemo?`<div class="gdemo">${I.galDemo[lang]}</div>`:"")+`<div class="gnum">${pad(gIdx+1)} / ${pad(list.length)}</div><div class="gbar"><i></i></div>`;
+  th.innerHTML=list.length>1?list.map((g,i)=>`<button class="gth${i===gIdx?" on":""}" data-n="${i}" aria-label="${esc(g.t[lang])}"><img src="${esc(g.url)}" alt="" loading="lazy"></button>`).join(""):"";
+  tabs.querySelectorAll(".gtab").forEach(b=>b.onclick=()=>{gFilter=b.dataset.f;gIdx=0;gEl=0;gDir=1;renderGallery()});
+  th.querySelectorAll(".gth").forEach(b=>b.onclick=()=>{const n=+b.dataset.n;goTo(n,n>gIdx?1:-1)});
+  const pv=root.querySelector(".gnav.p"),nx=root.querySelector(".gnav.n");
+  if(pv)pv.onclick=()=>goTo(gIdx-1,-1);if(nx)nx.onclick=()=>goTo(gIdx+1,1);
+  let sx=0,moved=false;
+  root.onpointerenter=()=>gPause=true;root.onpointerleave=()=>gPause=false;
+  root.onpointerdown=e=>{sx=e.clientX;moved=false};
+  root.onpointerup=e=>{const dx=e.clientX-sx;if(Math.abs(dx)>50){moved=true;goTo(gIdx+(dx<0?1:-1),dx<0?1:-1)}};
+  root.onclick=e=>{if(moved||e.target.closest(".gnav"))return;const s=e.target.closest(".gs.on");if(s){$("#modalImg").src=s.querySelector("img").src;$("#modal").style.display="flex"}};
+}
+function goTo(n,d){
+  const root=$("#gal"),list=gList();if(!root||list.length<2)return;
+  n=(n+list.length)%list.length;if(n===gIdx)return;
+  const sl=[...root.querySelectorAll(".gs")],old=sl[gIdx],nw=sl[n];
+  gDir=d;root.dataset.d=d;
+  sl.forEach(x=>x.classList.remove("out"));
+  old.classList.remove("on");old.classList.add("out");
+  void nw.offsetWidth;nw.classList.add("on");
+  clearTimeout(gTimer);gTimer=setTimeout(()=>old.classList.remove("out"),1250);
+  gIdx=n;gEl=0;
+  document.querySelectorAll(".gth").forEach((b,i)=>b.classList.toggle("on",i===n));
+  const t=document.querySelector(".gth.on"),box=$("#gthumbs");
+  if(t&&box)box.scrollTo({left:t.offsetLeft-box.clientWidth/2+t.clientWidth/2,behavior:"smooth"});
+  const gn=root.querySelector(".gnum");if(gn)gn.textContent=pad(n+1)+" / "+pad(list.length);
+}
+(function(){
+  let last=performance.now();
+  const sec=document.getElementById("gallery");
+  if(sec&&window.IntersectionObserver)new IntersectionObserver(es=>gInView=es[0].isIntersecting).observe(sec);
+  const rm=matchMedia("(prefers-reduced-motion: reduce)").matches;
+  (function tick(now){
+    const d=Math.min(now-last,100);last=now;
+    if(!rm&&!gPause&&gInView&&!document.hidden&&gList().length>1){gEl+=d;if(gEl>=GDUR)goTo(gIdx+1,1)}
+    const b=document.querySelector(".gbar i");if(b)b.style.transform=`scaleX(${Math.min(gEl/GDUR,1)})`;
+    requestAnimationFrame(tick);
+  })(last);
+})();
 
 function render(){
   document.documentElement.lang=lang?"en":"id";
@@ -400,13 +701,17 @@ function render(){
   $("#edition").textContent=new Date().toLocaleDateString(lang?"en-US":"id-ID",{weekday:"long"})+(lang?" Edition · 2026":" Edisi · 2026");
   $("#langID").classList.toggle("on",!lang);$("#langEN").classList.toggle("on",!!lang);
   $("#caps").innerHTML=CAPS.map((c,i)=>`<div class="cap tilt"><div class="lab accent">${pad(i+1)}</div><h3>${c[lang]}</h3><p>${c[2+lang]}</p></div>`).join("");
-  $("#exp").innerHTML=EXP.map(e=>`<article class="ti"><div class="td">${e.d.replace(" — ","<br>— ")}${e.p?`<br><br>${e.p}`:""}</div><div>${e.l?`<div class="nl" style="margin-bottom:12px">${e.l}</div>`:""}<h3 class="tt">${e.t[lang]}</h3>${e.o?`<p class="org">${e.o[lang]}</p>`:""}${e.b?`<ul>${e.b.map(b=>`<li>${b[lang]}</li>`).join("")}</ul>`:`<p class="x">${e.x[lang]}</p>`}</div></article>`).join("");
+  $("#exp").innerHTML=EXP.map((e,i)=>`<article class="ti"><div class="td">${e.d.replace(" — ","<br>— ")}${e.p?`<br><br>${e.p}`:""}</div><div>${e.l?`<div class="nl" style="margin-bottom:12px">${e.l}</div>`:""}<h3 class="tt">${e.t[lang]}</h3>${e.o?`<p class="org">${e.o[lang]}</p>`:""}${e.u?`<a class="lnk vis" href="${e.u}" target="_blank" rel="noopener">${I.visit[lang]}</a>`:""}${e.b?`<ul>${e.b.map(b=>`<li>${b[lang]}</li>`).join("")}</ul>`:`<p class="x">${e.x[lang]}</p>`}${e.pv?`<div class="pv"><div class="wbar"><div class="dots"><i></i><i></i><i></i></div><span>${e.pv.replace("https://","")}</span><a class="accent" href="${e.pv}" target="_blank" rel="noopener">${I.openSite[lang]}</a></div><div class="pvf"><iframe src="${e.pv}" loading="lazy" title="Preview ${esc(e.o?e.o[lang]:"")}" sandbox="allow-scripts allow-same-origin allow-popups allow-forms"></iframe></div><div class="pvn">${I.pvNote[lang]}</div></div>`:""}</div></article>`).join("");
   $("#proj").innerHTML=PROJ.map((p,i)=>`<article class="card tilt ${p.w?"w2":""}"><div class="row"><span class="lab accent">PROJECT ${pad(i+1)}</span><span class="tag">${p.k}</span></div><h3>${p.t[lang]}</h3><p>${p.d[lang]}</p><div class="tags">${p.g.split(" ").map(x=>`<span class="tag">${x.replace(/-/g," ")}</span>`).join("")}</div></article>`).join("");
   $("#skills-grid").innerHTML=SK.map(s=>`<div class="card tilt"><div class="lab accent">${s[0]}</div><ul class="sl">${s[1].split(",").map(x=>`<li>${x}</li>`).join("")}</ul></div>`).join("");
   $("#soft").innerHTML=SOFT.map(x=>`<span class="tag">${x}</span>`).join("");
   $("#others").innerHTML=OTH.map((o,i)=>`<div class="tilt"><span class="lab accent">${pad(i+1)}</span><h3>${o[0]}</h3><p>${o[1][lang]}</p></div>`).join("");
   $("#certs").innerHTML=CERT.map((c,i)=>`<div class="tilt"><span class="lab accent">${pad(i+1)}</span><h3>${pick(c[0])}</h3><p>${c[1]}</p></div>`).join("");
   renderRepos();
+  renderGallery();
+  document.querySelectorAll(".wa-link").forEach(a=>a.href=waURL(I.waMsg[lang]));
+  document.querySelectorAll("[data-ph]").forEach(e=>e.placeholder=I[e.dataset.ph][lang]);
+  fitPreviews();
 }
 function renderRepos(){
   const g=$("#grid"),s=$("#gh-status");
@@ -436,12 +741,19 @@ async function loadRepos(){
 function setLang(l){lang=l;try{localStorage.setItem("lang",l?"en":"id")}catch(e){}render()}
 $("#langID").onclick=()=>setLang(0);$("#langEN").onclick=()=>setLang(1);
 $("#tick").innerHTML=[...TICK,...TICK,...TICK,...TICK].map(x=>`<span>✦ ${x}</span>`).join("");
-render();loadRepos();
+document.querySelectorAll("[data-ic]").forEach(e=>{e.outerHTML=ICON[e.dataset.ic]||""});
+render();loadRepos();loadGallery();
 
 /* ============ MODAL & MUSIC ============ */
 const modal=$("#modal");
 $("#photo").onclick=e=>{$("#modalImg").src=e.target.src;modal.style.display="flex"};
 modal.onclick=()=>modal.style.display="none";
+$("#waForm").addEventListener("submit",e=>{
+  e.preventDefault();
+  const n=$("#waName").value.trim(),m=$("#waMsg").value.trim();if(!n||!m)return;
+  const t=(lang?"Hello Hafiidh, I’m ":"Halo Hafiidh, saya ")+n+".\n\n"+m;
+  window.open(waURL(t),"_blank","noopener");
+});
 addEventListener("keydown",e=>{if(e.key==="Escape")modal.style.display="none"});
 const bgm=$("#bgMusic"),mt=$("#musicToggle"),ms=$("#musicStatus");let playing=false,fade;
 mt.onclick=()=>{
